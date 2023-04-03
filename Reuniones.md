@@ -26,3 +26,8 @@ En total se realizaron 2 reuniones de seguimiento, en estas llevaron acabo charl
 
 
 ## Reunión de finalización: 
+
+### Puntos a mejorar:
+
+> - Se podría tal vez corrido el modelo con más combinaciones (para lo que se requeriría unas 6 horas más de entrenamientos) y tener los datos de mejor calidad y con una limpieza de datos mejor, pero de resto está bien.
+> - Iniciar el proyecto con anticipación, esto con el fin de evitar retrasos. 
