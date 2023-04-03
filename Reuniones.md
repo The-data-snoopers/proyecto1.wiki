@@ -18,10 +18,11 @@ La entidad beneficiada es una organización dedica a la producción y reproducci
  
 
 ## Reuniones de seguimiento:
-Se recomienda mínimo una reunión de
-seguimiento semanal corta. También pueden ser correos de avance
-según lo defina el grupo. Pueden tener un tablero de control de las
-tareas, utilizando herramientas como Trello. 
+En total se realizaron 2 reuniones de seguimiento, en estas llevaron acabo charlas para ver el avance de las diferentes actividades a realizar.
+
+
+![image](https://user-images.githubusercontent.com/54651477/229403299-2895c8dc-1176-474d-838d-e8142ce19f8d.png)
+
 
 
 ## Reunión de finalización: 
